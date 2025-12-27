@@ -15,11 +15,13 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwind-css&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5C6BC0?logo=progressive-web-app&logoColor=white)
 
 ### 🎨 UI / UX
-![Responsive Design](https://img.shields.io/badge/Responsive-Design-success)
-![Clean UI](https://img.shields.io/badge/Clean-UI-blue)
-![Component Based](https://img.shields.io/badge/Component-Based-orange)
+UI/UX: Mobile First, Clean Design, Component-Based
 
 ### 🛠️ ابزارها
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
@@ -33,26 +35,34 @@
 
 ### 🔹 Personal Portfolio
 🔗 https://imamin.cam  
-- طراحی و پیاده‌سازی کامل توسط خودم  
+- طراحی و پیاده‌سازی کامل توسط خودم با **Next.js + Tailwind CSS**  
 - کاملاً ریسپانسیو (Mobile First)  
-- تمرکز روی UX و Performance  
+- قابلیت **PWA** برای تجربه بهتر روی موبایل  
 - استفاده به‌عنوان رزومه آنلاین  
 
-### 🔹 React admin-panel
-🔗 https://github.com/imamin1/admin-panel ⬅️  
+### 🔹 React Admin Panel
+🔗 https://github.com/imamin1/admin-panel  
 - پیاده‌سازی CRUD  
-- مدیریت state با React  
+- مدیریت state با React و TypeScript  
 - ساختار کامپوننتی و قابل توسعه  
+- آماده برای تبدیل به PWA  
 
-> 🔍 در حال توسعه پروژه‌های بیشتر با React و تمرکز روی Clean Code و Best Practices
+> 🔍 در حال توسعه پروژه‌های بیشتر با React, Next.js و تمرکز روی Clean Code و Best Practices
 
 ---
 
+## 📊 فعالیت GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_title=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact)
+
+---
 
 ## 📫 ارتباط با من
 - 🌐 Website: https://imamin.cam
-- 📧 Email: mohammadaminshirzad09@email.com ⬅️
-- 💼 LinkedIn: https://linkedin.com/in/amin-shizad ⬅️
+- 📧 Email: mohammadaminshirzad09@email.com
+- 💼 LinkedIn: https://linkedin.com/in/amin-shizad
 
 ---
 
